@@ -3,102 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Путешествия к самым красивым уголкам природы.">
-  <title>Дикая природа — путешествия, которые вдохновляют</title>
+  <meta name="description" content="Wildscape — идеи для путешествий, прогулок и отдыха на природе.">
+  <title>Wildscape — ближе к природе</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="header">
-    <a class="logo" href="#home" aria-label="Дикая природа — на главную"><span class="logo-mark">✳</span> wild<span>scape</span></a>
-    <nav class="menu" aria-label="Главное меню">
-      <a href="directions.html">Направления</a>
-      <a href="about.html">О проекте</a>
-      <a href="inspiration.html">Вдохновение</a>
-    </nav>
-    <a class="header-button" href="#contact">Начать путешествие <span>↗</span></a>
-    <button class="menu-toggle" aria-label="Открыть меню" onclick="document.querySelector('.menu').classList.toggle('menu-open')">☰</button>
-  </header>
+<header class="header">
+  <a class="logo" href="index.html#home" aria-label="Wildscape — главная"><span class="logo-mark">✳</span> wild<span>scape</span></a>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <nav class="menu" aria-label="Главная навигация">
+    <a href="index.html#home">Главная</a><a href="index.html#places">Места</a><a href="directions.html">Направления</a><a href="about.html">О проекте</a><a href="inspiration.html">Вдохновение</a>
+  </nav>
+  <a class="header-button" href="#contact">Найти вдохновение <span>↗</span></a>
+</header>
+<main id="home">
+  <section class="hero">
+    <img class="hero-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=85" alt="Горное озеро, окружённое лесом">
+    <div class="hero-shade"></div>
+    <div class="hero-content"><p class="eyebrow light">ВДОХНИ. ЗАМЕДЛИСЬ. ОТКРОЙ.</p><h1>Там, где<br><em>дышит</em> природа</h1><p class="hero-copy">Открой места, в которых хочется остаться. Маршруты, пейзажи и маленькие открытия вдали от городской суеты.</p><a class="button button-light" href="#places">Исследовать места <span>↓</span></a></div>
+    <div class="hero-note"><span class="note-line"></span><span>ПРИРОДА БЛИЖЕ, ЧЕМ КАЖЕТСЯ</span></div><div class="hero-count">01 <span>/ 07</span></div>
+  </section>
 
-  <main id="home">
-    <section class="hero">
-      <img class="hero-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=85" alt="Горное озеро, окружённое лесом">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow light">ВДОХНИ. ЗАМЕДЛИСЬ. ОТКРОЙ.</p>
-        <h1>Там, где<br><em>дышит</em> природа</h1>
-        <p class="hero-copy">Открой места, в которых хочется остаться. Маршруты, пейзажи и маленькие открытия вдали от городской суеты.</p>
-        <a class="button button-light" href="#places">Исследовать места <span>↓</span></a>
-      </div>
-      <div class="hero-note"><span class="note-line"></span><span>ПРИРОДА БЛИЖЕ, ЧЕМ КАЖЕТСЯ</span></div>
-      <div class="hero-count">01 <span>/ 04</span></div>
-    </section>
+  <section class="intro section-wrap" id="about">
+    <div class="section-kicker"><span>01</span> НАША ФИЛОСОФИЯ</div>
+    <div class="intro-grid"><h2>Иногда лучшее,<br>что можно сделать —<br><em>выйти на природу.</em></h2><div class="intro-text"><p>Мы верим, что настоящая перезагрузка начинается там, где заканчивается привычный маршрут. В шелесте листьев, прохладе горного воздуха и тишине у воды.</p><a class="text-link" href="about.html">Больше о проекте <span>↗</span></a></div></div>
+    <div class="intro-stats"><div><strong>01</strong><span>новый маршрут</span></div><div><strong>02</strong><span>время для себя</span></div><div><strong>∞</strong><span>поводов исследовать</span></div></div>
+  </section>
 
-    <section class="intro section-wrap" id="about">
-      <div class="section-kicker"><span>01</span> НАША ФИЛОСОФИЯ</div>
-      <div class="intro-grid">
-        <h2>Иногда лучшее,<br>что можно сделать —<br><em>выйти на природу.</em></h2>
-        <div class="intro-text">
-          <p>Мы верим, что настоящая перезагрузка начинается там, где заканчивается привычный маршрут. В шелесте листьев, прохладе горного воздуха и тишине у воды.</p>
-          <a class="text-link" href="#moments">Почувствовать атмосферу <span>↗</span></a>
-        </div>
-      </div>
-      <div class="intro-stats">
-        <div><strong>120+</strong><span>красивых мест</span></div>
-        <div><strong>18</strong><span>идей для маршрутов</span></div>
-        <div><strong>365</strong><span>дней для открытий</span></div>
-      </div>
-    </section>
+  <section class="places section-wrap" id="places">
+    <div class="section-heading"><div><div class="section-kicker"><span>02</span> ВЫБЕРИ СВОЙ МАРШРУТ</div><h2>Места, которые<br><em>запоминаются</em></h2></div><p>Отражения гор в прозрачной воде до бескрайних лесов — у каждого места свой характер.</p></div>
+    <div class="places-grid">
+      <article class="place-card place-large"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85" alt="Озеро среди высоких гор"><div class="card-overlay"></div><div class="place-info"><span>01 / ГОРЫ И ОЗЁРА</span><h3>Тишина<br>высоты</h3><a href="directions.html#mountains" aria-label="Подробнее о горах">↗</a></div></article>
+      <article class="place-card"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85" alt="Солнечный свет в лесу"><div class="card-overlay"></div><div class="place-info"><span>02 / ЛЕСНЫЕ ТРОПЫ</span><h3>Зелёный<br>покой</h3><a href="directions.html#forest" aria-label="Подробнее о лесах">↗</a></div></article>
+      <article class="place-card"><img src="https://images.unsplash.com/photo-1473116763249-2ffaa01cf1a3?auto=format&fit=crop&w=1000&q=85" alt="Водопад среди зелени"><div class="card-overlay"></div><div class="place-info"><span>03 / ВОДА И СВЕТ</span><h3>Сила<br>стихии</h3><a href="directions.html#water" aria-label="Подробнее о водопадах">↗</a></div></article>
+    </div>
+    <a class="text-link" href="directions.html">Посмотреть все направления <span>↗</span></a>
+  </section>
 
-    <section class="places section-wrap" id="places">
-      <div class="section-heading">
-        <div><div class="section-kicker"><span>02</span> ВЫБЕРИ СВОЙ МАРШРУТ</div><h2>Места, которые<br><em>запоминаются</em></h2></div>
-        <p>Отражения гор в прозрачной воде до бескрайних лесов — у каждого места свой характер.</p>
-      </div>
-      <div class="places-grid">
-        <article class="place-card place-large">
-          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85" alt="Озеро среди высоких гор">
-          <div class="card-overlay"></div><div class="place-info"><span>01 / ГОРЫ И ОЗЁРА</span><h3>Тишина<br>высоты</h3><a href="#contact" aria-label="Подробнее о горах">↗</a></div>
-        </article>
-        <article class="place-card">
-          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85" alt="Солнечный свет в густом лесу">
-          <div class="card-overlay"></div><div class="place-info"><span>02 / ЛЕСНЫЕ ТРОПЫ</span><h3>Зелёный<br>покой</h3><a href="#contact" aria-label="Подробнее о лесах">↗</a></div>
-        </article>
-        <article class="place-card">
-          <img src="https://images.unsplash.com/photo-1473116763249-2ffaa01cf1ao?auto=format&fit=crop&w=1000&q=85" alt="Водопад в окружении зелени">
-          <div class="card-overlay"></div><div class="place-info"><span>03 / ВОДА И СВЕТ</span><h3>Сила<br>стихии</h3><a href="#contact" aria-label="Подробнее о водопадах">↗</a></div>
-        </article>
-      </div>
-    </section>
+  <section class="quote-band" id="moments"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=2000&q=85" alt="Дикая природа в мягком утреннем свете"><div class="quote-overlay"></div><div class="quote-content"><span>03 / МАЛЕНЬКОЕ НАПОМИНАНИЕ</span><h2>«В природе нет ничего<br>совершенного, и всё совершенно».</h2><p>— Алиса Уокер</p></div></section>
 
-    <section class="quote-band">
-      <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=2000&q=85" alt="Олень в лесу на рассвете">
-      <div class="quote-overlay"></div>
-      <div class="quote-content"><span>МАЛЕНЬКОЕ НАПОМИНАНИЕ</span><h2>«Земля не принадлежит нам.<br>Это мы принадлежим Земле».</h2><p>— слова, которые стоит помнить</p></div>
-    </section>
+  <section class="moments section-wrap" id="ideas">
+    <div class="section-kicker"><span>04</span> МОМЕНТЫ ДЛЯ СЕБЯ</div><div class="moments-heading"><h2>Заметь красоту<br><em>в простом</em></h2><p>Необязательно уезжать далеко, чтобы почувствовать магию природы. Начни с малого.</p></div>
+    <div class="moment-list"><article class="moment-item"><span>01</span><div><h3>Встреть рассвет</h3><p>Найди тихое место и посмотри, как просыпается новый день.</p></div><b>↗</b></article><article class="moment-item"><span>02</span><div><h3>Пройдись без маршрута</h3><p>Оставь планы на потом и позволь тропинке удивить тебя.</p></div><b>↗</b></article><article class="moment-item"><span>03</span><div><h3>Устрой цифровую паузу</h3><p>Отложи телефон. Иногда самое важное происходит вокруг.</p></div><b>↗</b></article></div>
+  </section>
 
-    <section class="moments section-wrap" id="moments">
-      <div class="section-kicker"><span>03</span> МОМЕНТЫ ДЛЯ СЕБЯ</div>
-      <div class="moments-heading"><h2>Заметь красоту<br><em>в простом</em></h2><p>Необязательно уезжать далеко, чтобы почувствовать магию природы. Начни с малого.</p></div>
-      <div class="moment-list">
-        <div class="moment-item"><span>01</span><div><h3>Встреть рассвет</h3><p>Найди тихое место и посмотри, как просыпается новый день.</p></div><b>↗</b></div>
-        <div class="moment-item"><span>02</span><div><h3>Пройдись без маршрута</h3><p>Оставь планы на потом и позволь тропинке удивить тебя.</p></div><b>↗</b></div>
-        <div class="moment-item"><span>03</span><div><h3>Устрой цифровую паузу</h3><p>Отложи телефон. Иногда самое важное происходит вокруг.</p></div><b>↗</b></div>
-      </div>
-    </section>
+  <section class="tips-section" id="tips"><div class="section-wrap tips-inner"><div><div class="section-kicker"><span>05</span> ПЕРЕД ПРОГУЛКОЙ</div><h2>Небольшая<br><em>подготовка</em></h2><p>Чтобы отдых на природе был комфортным, достаточно заранее подумать о нескольких простых вещах.</p></div><div class="tips-grid"><article class="tip-card"><span>01</span><h3>Одежда по погоде</h3><p>Проверь прогноз и выбери удобную обувь.</p></article><article class="tip-card"><span>02</span><h3>Вода и перекус</h3><p>Возьми с собой воду и что-нибудь лёгкое.</p></article><article class="tip-card"><span>03</span><h3>Бережное отношение</h3><p>Оставляй после себя чистоту и не тревожь животных.</p></article><article class="tip-card"><span>04</span><h3>Заряд телефона</h3><p>Сохрани маршрут заранее и проверь заряд.</p></article></div></div></section>
 
-    <section class="contact" id="contact">
-      <div class="contact-inner"><div class="section-kicker light"><span>04</span> ТВОЁ СЛЕДУЮЩЕЕ ПРИКЛЮЧЕНИЕ</div><h2>Мир ждёт,<br><em>пора открывать.</em></h2><p>Сохрани эту страницу как напоминание чаще бывать на природе.</p><a class="button button-light" href="#home">Наверх <span>↑</span></a></div>
-      <div class="contact-leaf">✳</div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a class="logo footer-logo" href="#home"><span class="logo-mark">✳</span> wild<span>scape</span></a>
-    <p>Ближе к природе. Ближе к себе.</p>
-    <span class="copyright">© 2026 WILDSCAPE</span>
-  </footer>
+  <section class="contact" id="contact"><div class="contact-inner"><div class="section-kicker light"><span>06</span> ТВОЁ СЛЕДУЮЩЕЕ ПРИКЛЮЧЕНИЕ</div><h2>Мир ждёт,<br><em>пора открывать.</em></h2><p>Выбери направление и найди время для маленького путешествия.</p><a class="button button-light" href="directions.html">Выбрать маршрут <span>↗</span></a></div><div class="contact-leaf">✳</div></section>
+</main>
+<footer class="footer"><a class="logo footer-logo" href="index.html#home"><span class="logo-mark">✳</span> wild<span>scape</span></a><nav class="footer-nav"><a href="index.html#places">Места</a><a href="directions.html">Направления</a><a href="about.html">О проекте</a><a href="inspiration.html">Вдохновение</a></nav><p>Ближе к природе. Ближе к себе.</p><span class="copyright">© 2026 WILDSCAPE</span></footer>
 </body>
 </html>
